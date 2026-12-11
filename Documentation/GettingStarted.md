@@ -10,12 +10,17 @@ There are 3 steps to getting started with the logging framework:
 
 ### Add CocoaLumberjack to your project
 
-#### CocoaPods
+#### Swift Package Manager
 
-```ruby
-	platform :ios, '10.0'
-	pod 'CocoaLumberjack'
+As of CocoaLumberjack 3.6.0, you can use the Swift Package Manager as integration method.
+If you want to use the Swift Package Manager as integration method, either use Xcode to add the package dependency or add the following dependency to your Package.swift:
+
+```swift
+.package(url: "https://github.com/CocoaLumberjack/CocoaLumberjack", from: "3.9.0"),
 ```
+
+Note that you may need to add both products, `CocoaLumberjack` and `CocoaLumberjackSwift` to your target since SPM sometimes fails to detect that `CocoaLumberjackSwift` depends on `CocoaLumberjack`.
+
 
 #### Carthage
 
@@ -26,7 +31,7 @@ There are 3 steps to getting started with the logging framework:
 
 #### Manual installation
 
-_Please note, installation via CocoaPods or Carthage is much simpler and recommended by the development team_
+_Please note, installation via Swift Package Manager or Carthage is much simpler and recommended by the development team_
 
 * Add in the CocoaLumberjack files to your project using git submodules
 

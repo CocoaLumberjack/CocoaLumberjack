@@ -16,7 +16,7 @@ When reporting issues, please include the following:
 
 - The platform name and version (e.g. iOS 13.4)
 - The library version
-- The integration method (e.g. Swift Package Manager / CocoaPods / Carthage / manually)
+- The integration method (e.g. Swift Package Manager / Carthage / manually)
 - The version of Xcode you're using
 - The full output of any stack trace or compiler error
 - A small reproduction project that replicates the issue (especially if the way to reproduce the issue is not straight-forward)
@@ -37,4 +37,3 @@ Checklist:
 - If you've added code that should be tested, add tests.
 - If you've changed APIs, update the documentation.
 - Ensure the test suite passes.
-- Make sure your code lints (`pod lib lint`)

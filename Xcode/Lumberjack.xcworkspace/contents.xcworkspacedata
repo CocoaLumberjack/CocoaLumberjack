@@ -11,9 +11,6 @@
          location = "group:CHANGELOG.md">
       </FileRef>
       <FileRef
-         location = "group:CocoaLumberjack.podspec">
-      </FileRef>
-      <FileRef
          location = "group:LICENSE">
       </FileRef>
       <FileRef

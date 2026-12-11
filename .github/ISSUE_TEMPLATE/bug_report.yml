@@ -79,7 +79,6 @@ body:
       multiple: false
       options:
         - Swift Package Manager (SPM)
-        - CocoaPods
         - Carthage
         - Manual
     validations:

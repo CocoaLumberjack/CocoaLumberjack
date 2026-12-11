@@ -21,7 +21,7 @@ public import CocoaLumberjack
 #endif
 
 #if canImport(Synchronization)
-#if compiler(>=6.0) && !COCOAPODS // CocoaPods seems to merge the modules.
+#if compiler(>=6.0)
 @available(macOS 15, iOS 18, tvOS 18, watchOS 11, visionOS 2, *)
 extension DDLogLevel: @retroactive AtomicRepresentable {}
 #else

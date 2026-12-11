@@ -17,7 +17,7 @@ CocoaLumberjack
 
 ## How to get started
 
-First, install CocoaLumberjack via [Swift Package Manager](https://swift.org/package-manager/), [CocoaPods](https://cocoapods.org), [Carthage](https://github.com/Carthage/Carthage) or manually.
+First, install CocoaLumberjack via [Swift Package Manager](https://swift.org/package-manager/), [Carthage](https://github.com/Carthage/Carthage) or manually.
 Then use `DDOSLogger` for iOS 10 and later, or `DDTTYLogger` and `DDASLLogger` for earlier versions to begin logging messages.
 
 
@@ -33,31 +33,9 @@ If you want to use the Swift Package Manager as integration method, either use X
 Note that you may need to add both products, `CocoaLumberjack` and `CocoaLumberjackSwift` to your target since SPM sometimes fails to detect that `CocoaLumberjackSwift` depends on `CocoaLumberjack`.
 
 
-### CocoaPods
-
-```ruby
-platform :ios, '11.0'
-
-target 'SampleTarget' do
-  use_frameworks!
-  pod 'CocoaLumberjack/Swift'
-end
-```
-Note: `Swift` is a subspec which will include all the Obj-C code plus the Swift one, so this is sufficient.
-For more details about how to use Swift with Lumberjack, see [this conversation](https://github.com/CocoaLumberjack/CocoaLumberjack/issues/405).
-
-For Objective-C use the following:
-```ruby
-platform :ios, '11.0'
-
-target 'SampleTarget' do
-    pod 'CocoaLumberjack'
-end
-```
-
 ### Carthage
 
-Carthage is a lightweight dependency manager for Swift and Objective-C. It leverages CocoaTouch modules and is less invasive than CocoaPods.
+Carthage is a lightweight dependency manager for Swift and Objective-C. It leverages CocoaTouch modules.
 
 To install with Carthage, follow the instruction on [Carthage](https://github.com/Carthage/Carthage)
 
@@ -72,7 +50,7 @@ If you want to install CocoaLumberjack manually, read the [manual installation](
 
 ### Swift Usage
 
-Usually, you can simply `import CocoaLumberjackSwift`. If you installed CocoaLumberjack using CocoaPods, you need to use `import CocoaLumberjack` instead.
+Simply add `import CocoaLumberjackSwift` and then setup logging to your needs.
 
 ```swift
 DDLog.add(DDOSLogger.sharedInstance) // Uses os_log
